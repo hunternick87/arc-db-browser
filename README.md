@@ -123,7 +123,7 @@ This app uses `electron-updater` and publishes update artifacts to GitHub Releas
 
 Set these environment variables when running `electron-builder`:
 
-- `GH_OWNER` (e.g. `user`)
+- `GH_OWNER` (the GitHub account that owns the repo, e.g. `hunternick87`)
 - `GH_REPO` (e.g. `arc-db-browser`)
 - `GH_TOKEN` (a GitHub token with `repo` scope for private repos, or `public_repo` for public repos)
 
@@ -147,7 +147,7 @@ Notes:
 
 ```bash
 # Build + publish a Windows installer and update metadata
-GH_OWNER=... GH_REPO=... GH_TOKEN=... npm run build:win
+GH_OWNER=hunternick87 GH_REPO=arc-db-browser GH_TOKEN=<your-github-token> npm run build:win
 ```
 
 ### Frontend
